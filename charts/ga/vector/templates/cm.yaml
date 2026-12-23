@@ -3,7 +3,7 @@ kind: ConfigMap
 metadata:
   name: vector-aggregator-config
   labels:
-    {{- include "vector.labels" . | nindent 4 }}
+    {{- include "vector.labels" (dict "Values" .Values.vector "Chart" .Chart "Release" .Release) | nindent 4 }}
 data:
   aggregator.yaml: |
     data_dir: {{ .Values.vector.dataDir }}
