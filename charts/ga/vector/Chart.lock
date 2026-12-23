@@ -1,6 +1,6 @@
 dependencies:
 - name: vector
   repository: https://helm.vector.dev
-  version: 0.60.0
-digest: sha256:e51e4202c0d4246cecfba52911693d994f5be5c12125be1cace2f3c2d53c1a51
-generated: "2026-10-23T13:57:38.642952-06:00"
+  version: 0.64.0
+digest: sha256:9ec96fc9a21eb9b28583ece1f6ad9dd63ba9b0431f291985afba7cb9fe654a1a
+generated: "2026-12-23T14:46:40.317576-07:00"
