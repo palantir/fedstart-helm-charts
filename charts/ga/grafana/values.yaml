@@ -38,6 +38,8 @@ grafana:
       serve_from_sub_path: true
     plugins:
       public_key_retrieval_disabled: true
+    feature_toggles:
+      sqlExpressions: false
     database:
       type: postgres
       host: "__REPLACE_ME_DATABASE_HOST_DOMAIN"
